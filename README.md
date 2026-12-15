@@ -6,6 +6,19 @@ Prototipo de fin de curso de una caja fuerte domótica con **ESP32**, cerradura 
 
 [Ver Memoria Caja Fuerte (PDF)](Memoria%20Caja%20Fuerte.pdf) · [Descargar Word editable](Memoria%20Caja%20Fuerte.docx)
 
+### Índice de prácticas
+
+| Punto | Apartado | Páginas del PDF |
+| --- | --- | --- |
+| P01 | Idea y propuesta inicial | 2 |
+| P02 | Viabilidad técnica, tecnológica y económica | 3 |
+| P03 | Diagrama de bloques y arquitectura | 4 |
+| P04 | Esquema eléctrico y simulación | 5–8 |
+| P05 | Planificación y diagrama de Gantt | 9 |
+| P06 | Materiales, presupuesto, prevención y residuos | 10–11 |
+
+La portada del PDF tiene enlaces a cada práctica. El anexo de viabilidad empieza en la página 12.
+
 Archivos editables de la P04: [esquema de KiCad](P04/SafeGuard_P04.kicad_sch) y [modelo ngspice](P04/SafeGuard_P04.cir). La captura y las gráficas están en el Word.
 
 ## Funcionamiento previsto
