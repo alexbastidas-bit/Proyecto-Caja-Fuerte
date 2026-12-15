@@ -4,7 +4,7 @@ Prototipo de fin de curso de una caja fuerte domótica con **ESP32**, cerradura 
 
 ## Entrega
 
-[Descargar Memoria Caja Fuerte (Word)](Memoria%20Caja%20Fuerte.docx)
+[Ver Memoria Caja Fuerte (PDF)](Memoria%20Caja%20Fuerte.pdf) · [Descargar Word editable](Memoria%20Caja%20Fuerte.docx)
 
 Archivos editables de la P04: [esquema de KiCad](P04/SafeGuard_P04.kicad_sch) y [modelo ngspice](P04/SafeGuard_P04.cir). La captura y las gráficas están en el Word.
 
