@@ -1,0 +1,26 @@
+SafeGuard - ensayo transitorio de cerradura y adaptacion ECHO
+V1 v12 0 12
+Vctrl ctrl 0 PULSE(0 3.3 1m 1u 1u 30m 70m)
+Rcoil v12 n 24
+Lcoil n drain 100m
+Dfly drain v12 D1
+Slock drain 0 ctrl 0 SW1
+Vecho src 0 PULSE(0 5 5m 10n 10n 4m 100m)
+Rtop src echo 12k
+Rbottom echo 0 18k
+Cpin echo 0 20p
+.model SW1 SW(Ron=0.05 Roff=1G Vt=1.65 Vh=0.1)
+.model D1 D(Is=10n Rs=0.08)
+.tran 10u 65m
+.control
+run
+meas tran imax max i(Lcoil) from=1m to=31m
+meas tran vpeak max v(drain) from=31m to=55m
+meas tran i_post find i(Lcoil) at=45m
+meas tran v_echo max v(echo) from=5m to=10m
+set wr_vecnames
+set wr_singlescale
+wrdata transitorio.tsv v(ctrl) i(Lcoil) v(drain) v(src) v(echo)
+quit
+.endc
+.end

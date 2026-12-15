@@ -6,6 +6,8 @@ Prototipo de fin de curso de una caja fuerte domótica con **ESP32**, cerradura 
 
 [Descargar la memoria unificada P01–P06 (Word)](SafeGuard_Memoria_P01-P06.docx)
 
+Archivos editables de la P04: [esquema de KiCad](P04/SafeGuard_P04.kicad_sch) y [modelo ngspice](P04/SafeGuard_P04.cir). La captura y las gráficas están en el Word.
+
 ## Funcionamiento previsto
 
 1. El HC-SR04 detecta presencia cerca de la caja.
